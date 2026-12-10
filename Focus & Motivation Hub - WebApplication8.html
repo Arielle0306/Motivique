@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<!-- saved from url=(0023)https://localhost:7042/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus &amp; Motivation Hub - WebApplication8</title>
+    <link rel="stylesheet" href="./Focus &amp; Motivation Hub - WebApplication8_files/bootstrap.min.css">
+    <link rel="stylesheet" href="./Focus &amp; Motivation Hub - WebApplication8_files/site.css">
+    <link rel="stylesheet" href="./Focus &amp; Motivation Hub - WebApplication8_files/WebApplication8.styles.css">
+</head>
+<body>
+    <header b-42fh3oifxt="">
+        <nav b-42fh3oifxt="" class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div b-42fh3oifxt="" class="container-fluid">
+                <a class="navbar-brand" href="https://localhost:7042/">WebApplication8</a>
+                <button b-42fh3oifxt="" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span b-42fh3oifxt="" class="navbar-toggler-icon"></span>
+                </button>
+                <div b-42fh3oifxt="" class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul b-42fh3oifxt="" class="navbar-nav flex-grow-1">
+                        <li b-42fh3oifxt="" class="nav-item">
+                            <a class="nav-link text-dark" href="https://localhost:7042/">Home</a>
+                        </li>
+                        <li b-42fh3oifxt="" class="nav-item">
+                            <a class="nav-link text-dark" href="https://localhost:7042/Home/Privacy">Privacy</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div b-42fh3oifxt="" class="container">
+        <main b-42fh3oifxt="" role="main" class="pb-3">
+            
+<style>
+    .hub-container {
+        max-width: 920px;
+        margin: 1.5rem auto;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .hub-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .stats-badge {
+        background: #0f172a;
+        color: #38bdf8;
+        padding: 0.6rem 1.1rem;
+        border-radius: 12px;
+        font-weight: 600;
+    }
+
+    .quote-banner {
+        background: linear-gradient(135deg, #2563eb, #7c3aed);
+        color: #ffffff;
+        padding: 2rem;
+        border-radius: 16px;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.2);
+        margin-bottom: 1.75rem;
+    }
+
+    .quote-text {
+        font-size: 1.35rem;
+        font-weight: 600;
+        font-style: italic;
+        margin-bottom: 0.5rem;
+    }
+
+    .quote-author {
+        font-size: 0.95rem;
+        opacity: 0.9;
+        margin-bottom: 1.2rem;
+    }
+
+    .btn-quote {
+        background: rgba(255, 255, 255, 0.18);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        color: #ffffff;
+        padding: 0.5rem 1.2rem;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+        .btn-quote:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+    .goal-box {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 14px;
+        padding: 1.1rem 1.5rem;
+        margin-bottom: 1.75rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .goal-input {
+        flex: 1;
+        min-width: 220px;
+        padding: 0.55rem 0.9rem;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+    }
+
+    .hub-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+        .hub-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .hub-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 1.75rem;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mode-tabs {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .mode-btn {
+        flex: 1;
+        background: #f1f5f9;
+        border: 1px solid #cbd5e1;
+        padding: 0.45rem;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+        .mode-btn.active {
+            background: #2563eb;
+            color: #ffffff;
+            border-color: #2563eb;
+        }
+
+    .timer-display {
+        font-size: 3.75rem;
+        font-weight: 800;
+        text-align: center;
+        color: #2563eb;
+        margin: 1rem 0;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .timer-controls {
+        display: flex;
+        justify-content: center;
+        gap: 0.75rem;
+        margin-top: auto;
+    }
+
+    .btn-hub {
+        padding: 0.6rem 1.25rem;
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+        color: #ffffff;
+        cursor: pointer;
+    }
+
+    .btn-start {
+        background: #10b981;
+    }
+
+    .btn-pause {
+        background: #f59e0b;
+    }
+
+    .btn-reset {
+        background: #64748b;
+    }
+
+    .task-form {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .task-input {
+        flex: 1;
+        padding: 0.6rem 0.9rem;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+    }
+
+    .btn-add {
+        background: #2563eb;
+        color: #ffffff;
+        border: none;
+        padding: 0.6rem 1.1rem;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .task-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        max-height: 240px;
+        overflow-y: auto;
+    }
+
+    .task-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.65rem 0.5rem;
+        border-bottom: 1px solid #f1f5f9;
+        cursor: pointer;
+    }
+
+        .task-item.completed span {
+            text-decoration: line-through;
+            color: #94a3b8;
+        }
+
+    .delete-btn {
+        background: none;
+        border: none;
+        color: #ef4444;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .task-footer {
+        display: flex;
+        justify-content: space-between;
+        margin-top: auto;
+        padding-top: 1rem;
+        font-size: 0.85rem;
+        color: #64748b;
+    }
+</style>
+
+<div class="hub-container">
+    <div class="hub-header">
+        <div>
+            <h2 id="greetingText" class="fw-bold mb-0">Welcome Back!</h2>
+            <small id="dateText" class="text-muted"></small>
+        </div>
+        <div class="stats-badge">
+            Focus Sessions: <span id="sessionCount">0</span>
+        </div>
+    </div>
+
+    <div class="quote-banner">
+        <div class="quote-text" id="quoteText">"Small daily improvements over time lead to stunning results."</div>
+        <div class="quote-author" id="quoteAuthor">— Robin Sharma</div>
+        <button class="btn-quote" onclick="location.reload()">New Quote</button>
+    </div>
+
+    <div class="goal-box">
+        <label for="mainGoal" class="fw-bold text-primary">Main Focus Today:</label>
+        <input type="text" id="mainGoal" class="goal-input" placeholder="What is the #1 thing you want to finish today?" oninput="saveGoal()">
+    </div>
+
+    <div class="hub-grid">
+        <div class="hub-card">
+            <h4 class="fw-bold mb-3">Focus Timer</h4>
+            <div class="mode-tabs">
+                <button class="mode-btn active" id="btnFocus" onclick="setMode('focus')">Focus (25m)</button>
+                <button class="mode-btn" id="btnBreak" onclick="setMode('break')">Break (5m)</button>
+            </div>
+            <div class="timer-display" id="timerDisplay">25:00</div>
+            <div class="timer-controls">
+                <button class="btn-hub btn-start" onclick="startTimer()">Start</button>
+                <button class="btn-hub btn-pause" onclick="pauseTimer()">Pause</button>
+                <button class="btn-hub btn-reset" onclick="resetTimer()">Reset</button>
+            </div>
+        </div>
+
+        <div class="hub-card">
+            <h4 class="fw-bold mb-3">Action Checklist</h4>
+            <div class="task-form">
+                <input type="text" id="taskInput" class="task-input" placeholder="Add a new task..." onkeypress="handleKeyPress(event)">
+                <button class="btn-add" onclick="addTask()">Add</button>
+            </div>
+            <ul class="task-list" id="taskList"></ul>
+            <div class="task-footer">
+                <span id="taskCounter">0 tasks remaining</span>
+                <button class="btn btn-link btn-sm p-0 text-muted" onclick="clearCompleted()">Clear completed</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const now = new Date();
+    const hour = now.getHours();
+    document.getElementById("greetingText").innerText =
+        hour < 12 ? "Good Morning!" : hour < 18 ? "Good Afternoon!" : "Good Evening!";
+    document.getElementById("dateText").innerText = now.toLocaleDateString(undefined, {
+        weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+    });
+
+    const goalInput = document.getElementById("mainGoal");
+    goalInput.value = localStorage.getItem("mvcDailyGoal") || "";
+    function saveGoal() {
+        localStorage.setItem("mvcDailyGoal", goalInput.value);
+    }
+
+    let currentMode = "focus";
+    let timeLeft = 25 * 60;
+    let timerInterval = null;
+    let completedSessions = parseInt(localStorage.getItem("mvcFocusSessions")) || 0;
+    document.getElementById("sessionCount").innerText = completedSessions;
+
+    function setMode(mode) {
+        pauseTimer();
+        currentMode = mode;
+        document.getElementById("btnFocus").classList.toggle("active", mode === "focus");
+        document.getElementById("btnBreak").classList.toggle("active", mode === "break");
+        timeLeft = mode === "focus" ? 25 * 60 : 5 * 60;
+        updateDisplay();
+    }
+
+    function updateDisplay() {
+        const m = Math.floor(timeLeft / 60);
+        const s = timeLeft % 60;
+        document.getElementById("timerDisplay").innerText =
+            String(m).padStart(2, '0') + ":" + String(s).padStart(2, '0');
+    }
+
+    function startTimer() {
+        if (timerInterval) return;
+        timerInterval = setInterval(function () {
+            if (timeLeft > 0) {
+                timeLeft--;
+                updateDisplay();
+            } else {
+                clearInterval(timerInterval);
+                timerInterval = null;
+                if (currentMode === "focus") {
+                    completedSessions++;
+                    localStorage.setItem("mvcFocusSessions", completedSessions);
+                    document.getElementById("sessionCount").innerText = completedSessions;
+                    alert("Focus session complete! Take a 5-minute break.");
+                    setMode("break");
+                } else {
+                    alert("Break over! Ready for another focus session?");
+                    setMode("focus");
+                }
+            }
+        }, 1000);
+    }
+
+    function pauseTimer() {
+        clearInterval(timerInterval);
+        timerInterval = null;
+    }
+
+    function resetTimer() {
+        pauseTimer();
+        timeLeft = currentMode === "focus" ? 25 * 60 : 5 * 60;
+        updateDisplay();
+    }
+
+    let tasks = JSON.parse(localStorage.getItem("mvcTasks")) || [
+        { text: "Run ASP.NET Core MVC successfully", completed: false },
+        { text: "Complete one 25-minute focus session", completed: false }
+    ];
+
+    function saveAndRenderTasks() {
+        localStorage.setItem("mvcTasks", JSON.stringify(tasks));
+        const list = document.getElementById("taskList");
+
+        </main>
+    </div>
+
+    <footer b-42fh3oifxt class="border-top footer text-muted">
+        <div b-42fh3oifxt class="container">
+            &copy; 2026 - WebApplication8 - <a href="/Home/Privacy">Privacy</a>
+        </div>
+    </footer>
+    <script src="/lib/jquery/dist/jquery.min.js"></script>
+    <script src="./Focus &amp; Motivation Hub - WebApplication8_files/bootstrap.bundle.min.js.download"></script>
+    <script src="./Focus &amp; Motivation Hub - WebApplication8_files/site.js.download"></script>
+    
+
+<!-- Visual Studio Browser Link -->
+<script type="text/javascript" src="./Focus &amp; Motivation Hub - WebApplication8_files/browserLink" async="async" id="__browserLink_initializationData" data-requestid="c4b3950964b2442e9bcb948920a82aa5" data-requestmappingfromserver="false" data-connecturl="http://localhost:53923/34d8a33d52834cddaa7a94ee0199b8fe/browserLink"></script>
+<!-- End Browser Link -->
+<script src="./Focus &amp; Motivation Hub - WebApplication8_files/aspnetcore-browser-refresh.js.download"></script>
+
+</main></div></body></html>
